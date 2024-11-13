@@ -1,5 +1,4 @@
-Respuestas a las preguntas formuladas en la sección de procedimiento
-
+Respuestas a las preguntas formuladas en la sección de procedimiento`
 
 ## 3) ¿Qué método(s) de asignación se debe(n) configurar? ¿En qué terminales se deben configurar los servicios requeridos? 
 ### Asignación Estática:
@@ -59,9 +58,18 @@ Usuarios de la Empresa: Deben acceder al servidor web exclusivamente a través d
 -**Configuración:** Crear una ACL que permita el tráfico desde las direcciones IP de los usuarios de la empresa en la Intranet Madrid al servidor web solo a través del puerto 443.
 -**Ubicación de la ACL:** En la interfaz de salida del router o multilayer switch de la Intranet Madrid.
 
-![image](https://github.com/user-attachments/assets/9c351831-1687-4c01-9ad8-eee2f4ad57c9)
 
 En este caso, el ACLs se encontrara ubicado en el R1_BOG
 
 ![image](https://github.com/user-attachments/assets/10c47e4e-62a3-46f0-a146-c6a52c1b0aef)
+
+## Enlace "Trunks", IEEE 802.1q ¿En que interfaces se deben configurar OSPF o EIFRP (no RIP), OSPFv2 o EIGRPv6 (no RIPng) y redistribución entre protocolos? Analice los requerimientos de red.
+
+
+
+## Tunneling VPN con IPsec ¿Dónde se deben configurar?
+
+
+
+##¿Qué servicio debe configurar para denegar el uso de SNMP a las demás VLANs?
 
