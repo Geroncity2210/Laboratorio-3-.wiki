@@ -63,13 +63,11 @@ En este caso, el ACLs se encontrara ubicado en el R1_BOG
 
 ![image](https://github.com/user-attachments/assets/10c47e4e-62a3-46f0-a146-c6a52c1b0aef)
 
-## Enlace "Trunks", IEEE 802.1q ¿En que interfaces se deben configurar OSPF o EIFRP (no RIP), OSPFv2 o EIGRPv6 (no RIPng) y redistribución entre protocolos? Analice los requerimientos de red.
-
-
 
 ## Tunneling VPN con IPsec ¿Dónde se deben configurar?
-
+En R1 y R2
 
 
 ##¿Qué servicio debe configurar para denegar el uso de SNMP a las demás VLANs?
+Un acess list
 
