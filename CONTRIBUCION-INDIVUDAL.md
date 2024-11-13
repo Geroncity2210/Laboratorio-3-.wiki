@@ -1,0 +1,1 @@
+Contribución de cada uno de los miembros del equipo
