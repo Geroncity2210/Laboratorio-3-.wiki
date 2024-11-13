@@ -1,0 +1,1 @@
+Retos presentados durante el desarrollo de la práctica
