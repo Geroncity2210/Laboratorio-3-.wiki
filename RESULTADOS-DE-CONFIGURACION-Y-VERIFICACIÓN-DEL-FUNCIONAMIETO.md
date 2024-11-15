@@ -3,7 +3,7 @@ El Simple Network Management Protocol (SNMP) es un protocolo de red utilizado pa
 ## Características principales de SNMP:
 Modelo de comunicación basado en agente-servidor:
 
-## Agente: Es un software que se ejecuta en el dispositivo de red (por ejemplo, un router o un switch) y que recopila información sobre el estado del dispositivo. El agente puede enviar notificaciones al sistema de gestión cuando ocurren ciertos eventos.
+Agente: Es un software que se ejecuta en el dispositivo de red (por ejemplo, un router o un switch) y que recopila información sobre el estado del dispositivo. El agente puede enviar notificaciones al sistema de gestión cuando ocurren ciertos eventos.
 Gestor (Manager): Es el software o herramienta que recopila la información de los agentes en los dispositivos de la red. El gestor puede ser un programa dedicado o una herramienta de monitoreo.
 Estructura de datos:
 
@@ -24,7 +24,7 @@ SNMPv3: Introduce autenticación y cifrado, lo que mejora la seguridad en la ges
 Aplicación de SNMP en la parte de "Configuración y Verificación" del laboratorio:
 En un laboratorio de redes, SNMP puede ser utilizado para:
 
-Configuración de dispositivos:
+### Configuración de dispositivos:
 
 A través del comando SNMP SET, se pueden cambiar configuraciones en dispositivos de red, como la configuración de interfaces o parámetros de tráfico.
 Por ejemplo, configurar límites de tráfico, habilitar o deshabilitar interfaces de red, o modificar configuraciones de seguridad de los dispositivos gestionados.
