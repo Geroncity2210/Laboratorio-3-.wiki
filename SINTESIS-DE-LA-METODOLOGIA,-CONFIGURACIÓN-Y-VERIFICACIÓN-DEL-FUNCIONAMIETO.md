@@ -2,14 +2,14 @@ La topología implementada utiliza una estructura de red con VLANs y enrutamient
 
 ## Configuración
 
-### Multilayer Switch (MLSW):
+### Multilayer Switch :
 -Configuración de interfaces para trunking, permitiendo el tráfico de VLANs específicas (10, 20, 30 y 99) y configurando el modo trunk en las interfaces.
 
 -Creación de interfaces VLAN con direcciones IPv6 asignadas para cada VLAN (10, 20, 30 y 99)​
 
 ![image](https://github.com/user-attachments/assets/09869bf9-f2c2-4458-a3f3-ff349fe56a33)
 
-### Router (R2_ESP):
+### Router :
 -Configuración de pools DHCPv6 para cada VLAN, asignando prefijos de direcciones y servidores DNS para proporcionar conectividad IPv6​(R2_ESP_running-config).
 
 ![image](https://github.com/user-attachments/assets/71821689-76d2-4e8d-90fa-bb16534dee49)
@@ -25,6 +25,13 @@ La topología implementada utiliza una estructura de red con VLANs y enrutamient
 ![image](https://github.com/user-attachments/assets/9293213b-f600-4c9f-a0c0-747e692cb793)
 
 
-### Switch de acceso (SW5_Intranet):
--Asignación de VLANs a los puertos de acceso y configuración de puertos de enlace troncal para el tráfico inter-VLAN en las interfaces FastEthernet, estableciendo VLAN nativa como la 99​(SW5_Intranet_running-co…).
+### Switch de acceso :
+
+-Asignación de VLANs a los puertos de acceso y configuración de puertos de enlace troncal para el tráfico inter-VLAN en las interfaces FastEthernet.
+
+![image](https://github.com/user-attachments/assets/664f4c3c-ed13-49c0-9991-c8db4d4574a8)
+
 -Configuración de Per-VLAN Spanning Tree Plus (PVST+) en modo PVST para evitar loops en la red.
+
+![image](https://github.com/user-attachments/assets/d514e973-b93b-427d-8d37-661ae8afc4b2)
+
