@@ -64,10 +64,16 @@ En este caso, el ACLs se encontrara ubicado en el R1_BOG
 ![image](https://github.com/user-attachments/assets/10c47e4e-62a3-46f0-a146-c6a52c1b0aef)
 
 ## Tunneling VPN con IPsec ¿Dónde se deben configurar?
-En R1 y R2
+En ISP_BOG e ISP_ESP, pues del uno al otro comienza el túnel que evita la zona IPv4 de la zona ISP
 
 ![image](https://github.com/user-attachments/assets/fb319254-4b6d-4f53-a813-b0b40c79d9ef)
 
 ## ¿Qué servicio debe configurar para denegar el uso de SNMP a las demás VLANs?
-Un acess list
 
+Cuando se trata sobre el servidor ubicado en la zona muerte el Access list esta en el Router de Bogotá, para el protocolo SNMP y la VPN utilizada en tuneling el Access list debe estar ubicado en ambos Router, como en el de España y Bogotá
+
+Router Bogota
+![image](https://github.com/user-attachments/assets/d148fc63-1a30-4754-9fe7-f87b89126f97)
+
+Router España
+![image](https://github.com/user-attachments/assets/d83a3b1b-8d87-457a-a844-a899200a6de5)
