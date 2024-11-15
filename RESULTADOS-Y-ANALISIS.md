@@ -1,4 +1,4 @@
-### 2. Proceso de montaje, configuración y validación de protocolos y servicios de red
+### Proceso de montaje, configuración y validación de protocolos y servicios de red
 Montaje y Configuración:
 
 -Montaje físico y lógico:
@@ -16,7 +16,7 @@ Validar que los dispositivos pueden obtener direcciones IP de manera automática
 Validar que las rutas entre subredes funcionan correctamente utilizando ping entre hosts de diferentes subredes.
 Comprobar que el servidor DNS está resolviendo correctamente los nombres de dominio.
 
-### 3. Evaluación del flujo bidireccional de datos (Tracker App - Tracker Replay - Tracker Dashboard)
+### Evaluación del flujo bidireccional de datos (Tracker App - Tracker Replay - Tracker Dashboard)
 Proceso de flujo de datos:
 
 -Tracker App: La aplicación cliente (Tracker App) envía datos de seguimiento al servidor, utilizando un protocolo de comunicación como HTTP o MQTT.
@@ -31,7 +31,7 @@ Justificación:
 -Verificar el tipo de tráfico (por ejemplo, HTTP o TCP) y los puertos utilizados.
 Confirmar que los datos se transmiten correctamente y que las aplicaciones reciben las respuestas adecuadas.
 
-### 4. Explicación del flujo bidireccional de mensajes SNMP
+###  Explicación del flujo bidireccional de mensajes SNMP
 Flujo de Mensajes SNMP:
 
 -Get: El gestor SNMP realiza una consulta a un dispositivo utilizando la operación GET para obtener el valor de una variable en la MIB, como el estado de una interfaz de red.
