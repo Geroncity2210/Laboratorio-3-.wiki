@@ -19,7 +19,7 @@ Para simplificar la gestión de direcciones IP de dispositivos finales como PC y
 
 -**Intranet Madrid (MAD):** PCs y printers en las VLANs respectivas.
 
-Para IPv6, se puede usar SLAAC (Stateless Address Autoconfiguration) o un servidor DCHPv6. La elección dependerá de las configuración deseada:
+Para IPv6, se puede usar SLAAC (Stateless Address Autoconfiguration) o un servidor DCHPv6 o ambas. En este caso usaremos ambos para la configuración:
 
 -**SLAAC** puede ser suficiente en entornos donde no se requieren configuraciones adicionales de DNS.
 
@@ -28,7 +28,7 @@ Para IPv6, se puede usar SLAAC (Stateless Address Autoconfiguration) o un servid
 ### Método de SLAAC para IPv6:
 SLAAC (Autoconfiguración sin estado) es una opción viable para los dispositivos finales en redes IPv6, permitiendo que los PCs generen automáticamente sus direcciones en función del prefijo de red anunciado por los routers.
 
-Es importante configurar los routers en las intranets BOG y MAD para enviar anuncios de prefijo que habiliten la autoconfiguración de IPv6 en los dispositivos finales de esas redes.
+Es importante configurar los routers en las intranets BOG y MAD para enviar anuncios de prefijo que habiliten la autoconfiguración de IPv6 en los dispositivos finales de esas redes. [1]
 
 
 ## Access Lists. ¿Dónde se deben ubicar los ACLs? 
@@ -64,13 +64,13 @@ En este caso, el ACLs se encontrara ubicado en el R1_BOG
 ![image](https://github.com/user-attachments/assets/10c47e4e-62a3-46f0-a146-c6a52c1b0aef)
 
 ## Tunneling VPN con IPsec ¿Dónde se deben configurar?
-En ISP_BOG e ISP_ESP, pues del uno al otro comienza el túnel que evita la zona IPv4 de la zona ISP
+En ISP_BOG e ISP_ESP, pues del uno al otro comienza el túnel que evita la zona IPv4 de la zona ISP [2]
 
 ![image](https://github.com/user-attachments/assets/fb319254-4b6d-4f53-a813-b0b40c79d9ef)
 
 ## ¿Qué servicio debe configurar para denegar el uso de SNMP a las demás VLANs?
 
-Cuando se trata sobre el servidor ubicado en la zona muerte el Access list esta en el Router de Bogotá, para el protocolo SNMP y la VPN utilizada en tuneling el Access list debe estar ubicado en ambos Router, como en el de España y Bogotá
+Cuando se trata sobre el servidor ubicado en la zona muerte el Access list esta en el Router de Bogotá, para el protocolo SNMP y la VPN utilizada en tuneling el Access list debe estar ubicado en ambos Router, como en el de España y Bogotá [3]
 
 Router Bogota
 ![image](https://github.com/user-attachments/assets/d148fc63-1a30-4754-9fe7-f87b89126f97)
