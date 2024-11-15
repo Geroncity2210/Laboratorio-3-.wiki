@@ -43,3 +43,6 @@ Beneficios de usar SNMP:
 Automatización: Permite configurar y gestionar múltiples dispositivos a la vez de manera automatizada.
 Monitoreo remoto: Los administradores de red pueden supervisar dispositivos de red sin necesidad de estar físicamente presentes.
 Detección temprana de problemas: Gracias a las notificaciones TRAP, los administradores pueden recibir alertas de eventos o fallos de dispositivos en tiempo real.
+
+
+![Imagen de WhatsApp 2024-11-15 a las 00 24 50_5fba003c](https://github.com/user-attachments/assets/c6c569a8-ab56-41d4-95f0-5515fd696a65)
